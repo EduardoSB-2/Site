@@ -1,0 +1,286 @@
+/* --- Variáveis de Tema (Dark Mode) --- */
+:root {
+    --fundo-principal: #121212; /* Um preto um pouco mais suave */
+    --fundo-card: #1e1e1e;    /* Cinza escuro para os cards */
+    --fundo-header: #1a1a1a;
+    --fundo-hover: #2a2a2a;
+    --fundo-tabela-zebra: #242424;
+    --cor-borda: #333333;
+    
+    --cor-texto: #e0e0e0;     /* Texto principal (cinza claro) */
+    --cor-titulo: #ffffff;    /* Títulos (branco puro) */
+    --cor-texto-secundario: #a0a0a0; /* Texto mais suave */
+    
+    --cor-primaria: #a040ff;      /* Roxo vibrante */
+    --cor-primaria-hover: #c780ff; /* Roxo mais claro para hover */
+}
+
+/* --- Reset e Configurações Globais --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--fundo-principal);
+    color: var(--cor-texto);
+    font-family: 'Inter', Arial, sans-serif;
+    line-height: 1.6;
+    padding-top: 80px; /* Espaço para o cabeçalho fixo */
+}
+
+/* --- Cabeçalho --- */
+.header {
+    width: 100%;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--fundo-header);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+    
+    /* Efeito fixo no topo */
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 1.5em; /* 24px */
+    font-weight: 700;
+    color: var(--cor-titulo);
+    letter-spacing: 1px;
+}
+
+.cta-button {
+    background-color: var(--cor-primaria);
+    color: var(--cor-titulo);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 0.9em; /* 14.4px */
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.cta-button:hover {
+    background-color: var(--cor-primaria-hover);
+    transform: translateY(-2px);
+}
+
+/* --- Container Principal --- */
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 40px auto; /* Espaçamento do topo e centralização */
+    
+    /* Usando grid para espaçamento consistente entre os cards */
+    display: grid;
+    gap: 30px;
+}
+
+/* --- Seção Hero --- */
+.hero {
+    background-color: var(--fundo-card);
+    padding: 50px 30px;
+    text-align: center;
+    border-radius: 8px;
+    border: 1px solid var(--cor-borda);
+}
+
+.hero h1 {
+    color: var(--cor-primaria);
+    font-size: 2.5em; /* 40px */
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 1.1em; /* 17.6px */
+    color: var(--cor-texto-secundario);
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* --- Estilo de Card Padrão --- */
+.card {
+    background-color: var(--fundo-card);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    border: 1px solid var(--cor-borda);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+.card h2 {
+    color: var(--cor-titulo);
+    font-size: 1.8em; /* 28.8px */
+    margin-top: 0;
+    margin-bottom: 20px;
+    border-bottom: 2px solid var(--cor-primaria);
+    padding-bottom: 10px;
+}
+
+.card p {
+    font-size: 0.95em; /* 15.2px */
+    margin-bottom: 15px;
+    color: var(--cor-texto);
+}
+
+/* --- Card de Tecnologias (Lista) --- */
+.tech-card ul {
+    list-style: none;
+    padding: 0;
+}
+
+.tech-card li {
+    background-color: var(--fundo-hover);
+    border: 1px solid var(--cor-borda);
+    border-radius: 6px;
+    padding: 14px 20px;
+    margin-bottom: 10px;
+    font-size: 0.95em;
+    color: var(--cor-texto);
+    transition: all 0.2s ease-in-out;
+}
+
+.tech-card li:hover {
+    border-color: var(--cor-primaria-hover);
+    transform: translateX(5px);
+}
+
+.tech-card li strong {
+    color: var(--cor-primaria-hover);
+    margin-right: 8px;
+    font-weight: 600;
+}
+
+/* --- Card de Requisitos (Tabelas) --- */
+.requirements-section h3 {
+    color: var(--cor-primaria-hover);
+    margin-top: 25px;
+    margin-bottom: 15px;
+    font-size: 1.25em; /* 20px */
+}
+
+.req-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+    border-radius: 8px;
+    overflow: hidden; /* Para o border-radius funcionar no cabeçalho */
+    border: 1px solid var(--cor-borda);
+}
+
+.req-table th {
+    /* Um cinza escuro, mas não o roxo, para não cansar */
+    background-color: #333333; 
+    color: var(--cor-titulo);
+    padding: 14px 18px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 0.9em;
+    text-transform: uppercase;
+}
+
+.req-table td {
+    padding: 14px 18px;
+    border-bottom: 1px solid var(--cor-borda);
+    color: var(--cor-texto);
+    font-size: 0.9em;
+    line-height: 1.5;
+}
+
+/* Coluna de ID */
+.req-table td:first-child {
+    font-weight: bold;
+    color: var(--cor-texto-secundario);
+    width: 110px;
+    white-space: nowrap;
+}
+
+/* Efeito "zebrado" dark mode */
+.req-table tbody tr:nth-child(even) {
+    background-color: var(--fundo-tabela-zebra);
+}
+
+.req-table tbody tr:hover {
+    background-color: var(--fundo-hover);
+}
+
+.req-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* --- Rodapé --- */
+.footer {
+    width: 100%;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 40px;
+    color: var(--cor-texto-secundario);
+    font-size: 0.85em;
+    border-top: 1px solid var(--cor-borda);
+}
+
+/* --- Media Queries (Responsividade) --- */
+@media (max-width: 768px) {
+    body {
+        padding-top: 70px; /* Ajusta para o header menor */
+    }
+
+    .header {
+        padding: 15px 5%;
+    }
+
+    .logo {
+        font-size: 1.3em;
+    }
+
+    .cta-button {
+        padding: 8px 15px;
+        font-size: 0.85em;
+    }
+
+    .container {
+        width: 95%;
+        margin: 20px auto;
+        gap: 20px;
+    }
+
+    .hero h1 {
+        font-size: 2em; /* 32px */
+    }
+
+    .hero p {
+        font-size: 1em;
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+    .card h2 {
+        font-size: 1.5em; /* 24px */
+    }
+
+    .req-table th,
+    .req-table td {
+        padding: 10px 12px;
+        font-size: 0.85em;
+    }
+}

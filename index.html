@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto Mythic - Apresentação</title>
+    
+    <!-- Importando uma fonte mais moderna (Inter) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+
+    <!-- Cabeçalho Fixo -->
+    <header class="header">
+        <div class="logo">
+            <!-- Usando um logo em texto como placeholder, já que não tenho o 'logo.png' -->
+            MYTHIC
+        </div>
+        <!-- Mudei o botão "Login" para um Call-to-Action mais apropriado -->
+    </header>
+
+    <!-- Container Principal de Conteúdo -->
+    <main class="container">
+
+        <!-- Seção Hero (Chamada Principal) -->
+        <section class="hero">
+            <h1>A Lenda Começa Aqui.</h1>
+            <p>Conheça mais sobre a comunidade Mythic e nosso projeto para democratizar o acesso aos jogos.</p>
+        </section>
+
+        <!-- Seção: O que é -->
+        <section class="card">
+            <h2>O que é o Projeto Mythic</h2>
+            <p>O Mythic é uma plataforma web de jogos que surge como uma resposta direta à desigualdade digital, permitindo ao usuário jogar diretamente no navegador, sem a necessidade de downloads ou computadores potentes. Com foco em títulos leves, o Mythic garante que qualquer pessoa, independentemente do hardware que possua, possa ter acesso a experiências de qualidade.</p>
+            <p>Além de ampliar o acesso aos jogos, o projeto cria um ambiente de oportunidade para desenvolvedores independentes, oferecendo um espaço para que publiquem, divulguem e testem seus próprios jogos, fortalecendo a cena criativa nacional e unindo jogadores e criadores em um mesmo ecossistema digital.</p>
+        </section>
+
+        <!-- Seção: Objetivo -->
+        <section class="card">
+            <h2>Nosso Objetivo</h2>
+            <p>O principal objetivo do Mythic é democratizar o acesso aos jogos digitais e impulsionar o desenvolvimento nacional. A plataforma busca tornar o mundo dos games mais acessível, inclusivo e colaborativo, permitindo que todos possam participar, seja jogando, criando ou compartilhando experiências.</p>
+            <p>Queremos construir um espaço que conecte talentos, gere visibilidade e incentive o aprendizado coletivo. Acreditamos que o entretenimento pode ser uma ferramenta poderosa de inclusão, e que o incentivo à produção nacional é essencial para o crescimento da economia criativa no Brasil.</p>
+            <p>Assim, o Mythic representa mais do que uma plataforma de jogos, é um ambiente de oportunidades, troca de conhecimento e valorização do talento brasileiro.</p>
+        </section>
+        
+        <!-- Seção: Solução -->
+        <section class="card">
+            <h2>A Solução</h2>
+            <p>A solução proposta pelo Mythic é simples, porém inovadora: criar um ambiente online acessível a todos, que funcione diretamente pelo navegador e reúna tanto jogadores quanto desenvolvedores em um mesmo espaço.</p>
+            <p>Por meio dessa proposta, o usuário poderá jogar títulos leves e otimizados sem depender de máquinas caras, enquanto criadores independentes terão a chance de publicar seus projetos e receber retorno da comunidade. Essa interação gera um ciclo de incentivo e colaboração, onde o público ajuda os criadores a melhorar, e os criadores oferecem novas experiências ao público.</p>
+            <p>Dessa forma, o Mythic se consolida como uma ponte entre talento e oportunidade, sendo um espaço que não apenas facilita o acesso aos jogos, mas também contribui para o fortalecimento do mercado nacional e para a visibilidade de novos desenvolvedores brasileiros.</p>
+        </section>
+
+        <!-- Seção: Desafios -->
+        <section class="card">
+            <h2>Desafios e Resolução</h2>
+            <p>Inicialmente, o projeto nasceu com o escopo de ser um site de jogos generalista. Contudo, durante a fase de análise de mercado e definição de público-alvo, identificamos uma oportunidade estratégica mais relevante focada em um nicho de mercado menos explorado.</p>
+            <p>Essa percepção nos levou a realizar um pivot estratégico na concepção do projeto, redefinindo o público para os jogadores com hardware de poucos recursos e desenvolvedores indie iniciantes.</p>
+            <p>Esta adaptação exigiu o ajuste da arquitetura e das funcionalidades do site para oferecer um valor agregado superior a esses nichos, assim se concentrando na otimização de performance e na facilitação da publicação e teste de jogos leves.</p>
+        </section>
+
+        <!-- Seção: Tecnologias -->
+        <section class="card tech-card">
+            <h2>Tecnologias Utilizadas</h2>
+            <ul>
+                <li><strong>Framework:</strong> Next.js / React</li>
+                <li><strong>Linguagem:</strong> TypeScript</li>
+                <li><strong>Banco de Dados:</strong> MySQL (Relacional)</li>
+                <li><strong>Editor:</strong> VSCode</li>
+                <li><strong>Design:</strong> Figma</li>
+                <li><strong>Controle de Versão:</strong> GitHub Colaborativo</li>
+            </ul>
+        </section>
+
+        <!-- Seção: Requisitos -->
+        <section class="card requirements-section">
+            <h2>Requisitos do Projeto</h2>
+
+            <h3>Requisitos Funcionais (RF)</h3>
+            <table class="req-table">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Descrição</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>RF01</td>
+                        <td>Permitir cadastro e login via e-mail.</td>
+                    </tr>
+                    <tr>
+                        <td>RF02</td>
+                        <td>Criar e personalizar perfil (nome, foto, status, avatar).</td>
+                    </tr>
+                    <tr>
+                        <td>RF03</td>
+                        <td>Exibir lista de jogos com categorias.</td>
+                    </tr>
+                    <tr>
+                        <td>RF04</td>
+                        <td>Implementar sistema de amigos.</td>
+                    </tr>
+                    <tr>
+                        <td>RF05</td>
+                        <td>Oferecer chats com amigos.</td>
+                    </tr>
+                    <tr>
+                        <td>RF06</td>
+                        <td>Permitir que desenvolvedores enviem seus próprios jogos para análise.</td>
+                    </tr>
+                    <tr>
+                        <td>RF07</td>
+                        <td>Permitir que o administrador aprove ou recuse jogos enviados.</td>
+                    </tr>
+                    <tr>
+                        <td>RF08</td>
+                        <td>Disponibilizar jogos aprovados para os usuários jogarem.</td>
+                    </tr>
+                    <tr>
+                        <td>RF09</td>
+                        <td>Permitir que usuários adicionem jogos à biblioteca pessoal.</td>
+                    </tr>
+                    <tr>
+                        <td>RF10</td>
+                        <td>Permitir comentários e avaliações em jogos publicados.</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>Requisitos Não Funcionais (RNF)</h3>
+            <table class="req-table">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Descrição</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>RNF01</td>
+                        <td>O sistema deve ser leve e otimizado para funcionar em computadores de baixo desempenho.</td>
+                    </tr>
+                    <tr>
+                        <td>RNF02</td>
+                        <td>A plataforma deve ser responsiva, adaptando-se a diferentes tamanhos de tela (PC, tablet e celular).</td>
+                    </tr>
+                    <tr>
+                        <td>RNF03</td>
+                        <td>O tempo de carregamento das páginas não deve ultrapassar 3 segundos em conexões comuns.</td>
+                    </tr>
+                    <tr>
+                        <td>RNF04</td>
+                        <td>Os dados de usuários e desenvolvedores devem ser protegidos com autenticação segura e criptografia.</td>
+                    </tr>
+                    <tr>
+                        <td>RNF05</td>
+                        <td>A interface deve ser intuitiva e de fácil navegação, permitindo que qualquer usuário utilize o sistema sem treinamento prévio.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="footer">
+        <p>&copy; 2025 Projeto Mythic. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
